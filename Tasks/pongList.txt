@@ -1,0 +1,13 @@
+// Steps to develop Pong                                
+// 1. Create a blank screen and Game Loop               ...[Check!]
+// 2. Draw the paddles and the ball                     ...[Check!]
+// 3. Move the ball around                              ...[Check!]
+// 4. Check for a collision with all edges              ...[Check!]
+// 5. Move the players paddle                           ...[Check!] 
+// 6. Move the CPU paddle with Artifical Intelligence   ...[Check!]
+// 7. Check for a collision with paddles                ...[Check!]
+// 8. Add a scoring system                              ...[Check!]
+
+//Additions:
+// 9. Add sound effects                                 ...[Check!]
+// 10. Change colors of the ball and paddles            ...[Check!]
